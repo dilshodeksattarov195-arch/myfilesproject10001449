@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicerender",
+        "uuid": 672336,
+        "checksum": "gdag4"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
